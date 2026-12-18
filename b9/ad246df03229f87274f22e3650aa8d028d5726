@@ -12,6 +12,7 @@ src/webview/components/chat/SessionListView.tsx
   s_e4a08959274903::t_d175c98e31200c 2168
   s_e4a08959274903::t_82ef78cd8f783c 2173-2174
   s_e4a08959274903::t_e0826b51d29d48 2179-2183
+  s_e4a08959274903::t_fa228e698b93f9 132
 docs/session-transfers.md
   s_e4a08959274903::t_6c92e14fa872f6 76-78
   s_e4a08959274903::t_359d3f0cfcbf1a 59-62
@@ -73,6 +74,8 @@ src/extension/rest-proxy/session-catalog.ts
   s_e4a08959274903::t_6fef4b0722de54 2290-2292,2300-2304,2310
   s_e4a08959274903::t_fafda4fc6c749e 2295-2299
   s_e4a08959274903::t_912e1b373bf55d 2311
+  s_e4a08959274903::t_e6c32342487a75 2293,2305-2309
+  s_e4a08959274903::t_fa228e698b93f9 2294
 src/webview/components/chat/session-location-actions.ts
   s_e4a08959274903::t_807280f38cc13e 16-27
 ---
