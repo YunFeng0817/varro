@@ -1,0 +1,24 @@
+src/webview/components/chat/SessionListView.test.tsx
+  s_ea828402239455::t_f4e19988c3005b 1132,1303
+  s_ea828402239455::t_d143aa8f538988 1118,1125-1129,1165
+src/webview/components/chat/SessionListView.tsx
+  s_ea828402239455::t_5810ff4d0f1e2a 2277
+  s_ea828402239455::t_90df2e377e0842 2317,2322
+  s_ea828402239455::t_b0943f21a45cd5 1317-1319,1412-1413,1416,1457,1465-1468,1473,2199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a5363af1952f332e73aec6ae29de0264ef1b85e7",
+  "prompts": {},
+  "sessions": {
+    "s_ea828402239455": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7e699906ffedGEtstXb6ypXP0",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}

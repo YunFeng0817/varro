@@ -1,0 +1,28 @@
+e2e/tests/toast-copy-layout.spec.ts
+  s_5f860b7b95afeb::t_2777b5cea65d8b 43-69
+src/webview/components/chat/SessionActionFeedback.test.tsx
+  s_5f860b7b95afeb::t_ceb03400574a81 48-82
+src/webview/components/chat/SessionActionFeedback.tsx
+  s_5f860b7b95afeb::t_042eb243513eaf 100-102
+  s_5f860b7b95afeb::t_0616c727be24db 151-153
+  s_5f860b7b95afeb::t_87f531ec98fa5e 139-149
+  s_5f860b7b95afeb::t_640d3e8c9b52df 1,88,98-99,116
+src/webview/styles/session-list.css
+  s_5f860b7b95afeb::t_74ca0382f0006a 1318-1327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1be8b5600262708423890d5849bad165db66533f",
+  "prompts": {},
+  "sessions": {
+    "s_5f860b7b95afeb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d74e66f49ffeci7as0PYQqqfYf",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/extension/rest-proxy.ts
+  s_f35d0f73a217f4::t_ad7ea1decaca63 3537-3552,3704-3724
+src/extension/rest-proxy.test.ts
+  s_f35d0f73a217f4::t_352e1823e09050 8410-8474
+src/webview/hooks/useOpenCode.sessionState.test.ts
+  s_f35d0f73a217f4::t_db5afdeb53293a 146-184
+src/webview/hooks/runtime/open-code-runtime-instance.ts
+  s_f35d0f73a217f4::t_1cbc203a2a55d6 25-28,3445-3448,3453,3455-3461,3473-3474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60ddd2b107938365644ce8bee5afd64f7d12bd10",
+  "prompts": {},
+  "sessions": {
+    "s_f35d0f73a217f4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d83966692ffenV5UHRARXOBuaQ",
+        "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
