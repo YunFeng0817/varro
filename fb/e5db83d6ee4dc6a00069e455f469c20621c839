@@ -1,0 +1,58 @@
+src/webview/lib/new-chat-draft.ts
+  s_2d365e0825fa2d::t_97842c6061919d 144-156,161
+  s_2d365e0825fa2d::t_f867888892ddbc 4,58-62,99
+src/webview/lib/workspace-selection.ts
+  s_2d365e0825fa2d::t_8b6b281b12e00e 5,11
+src/webview/hooks/runtime/open-code-runtime-instance.ts
+  s_2d365e0825fa2d::t_a45a3a209fa3e7 99,3524
+  s_2d365e0825fa2d::t_28b928a3acb0d8 3674
+src/extension/rest-proxy/session-catalog.ts
+  s_2d365e0825fa2d::t_dc142d4dda0b8b 432-436
+  s_2d365e0825fa2d::t_a2767eb98ae01a 431
+src/webview/components/chat/SessionListView.test.tsx
+  s_2d365e0825fa2d::t_982fd020664494 23,1421-1448
+  s_2d365e0825fa2d::t_052be0fc4663da 1449-1450
+src/extension/rest-proxy.ts
+  s_2d365e0825fa2d::t_3b0f43efe9f6c6 1101-1107
+  s_2d365e0825fa2d::t_c9a4978a9f8d1f 477-502
+  s_2d365e0825fa2d::t_44dbcb3fa8df41 476
+  s_2d365e0825fa2d::t_f38ef817e4cf0c 460
+src/webview/components/chat/SessionListView.tsx
+  s_5896d1af4528d4::t_61ea14fbb7c560 3312
+  s_2d365e0825fa2d::t_bf1697bac02c00 2513-2516
+  s_5896d1af4528d4::t_6c359d2ecd830d 3309-3311
+  s_5896d1af4528d4::t_48f5b70f3664f8 3313
+src/webview/lib/new-chat-draft.test.ts
+  s_2d365e0825fa2d::t_1f1f7e357ca785 9
+  s_2d365e0825fa2d::t_b10d00780084f1 478-513
+src/extension/rest-proxy/session-authorization.test.ts
+  s_2d365e0825fa2d::t_9b38eebdbd6445 746-755,782-789
+  s_2d365e0825fa2d::t_14a97139dce7ce 737-745,756-781,790-812
+src/webview/styles/session-list.css
+  s_2d365e0825fa2d::t_38794472473030 824-826,834-835,850-851
+  s_5896d1af4528d4::t_61ea14fbb7c560 763-764,827,836,848-849,852-856,877
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fbe5db83d6ee4dc6a00069e455f469c20621c839",
+  "prompts": {},
+  "sessions": {
+    "s_2d365e0825fa2d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d65ed34baffeKQhgy2ePVGEYlX",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_5896d1af4528d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d659730b6ffe0scwHWeHaJKpOA",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
