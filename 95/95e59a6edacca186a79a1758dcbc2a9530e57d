@@ -1,0 +1,21 @@
+src/webview/hooks/runtime/open-code-runtime-instance.ts
+  s_a66cce6b72bc06::t_4bdf5398697714 3521-3522
+src/webview/hooks/useOpenCode.sessionState.test.ts
+  s_a66cce6b72bc06::t_7f20ddcca12a46 338-389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9595e59a6edacca186a79a1758dcbc2a9530e57d",
+  "prompts": {},
+  "sessions": {
+    "s_a66cce6b72bc06": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d60b3847bffeCfhij82lLpsBbU",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
