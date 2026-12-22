@@ -1,0 +1,76 @@
+src/extension/rest-proxy/session-authorization.test.ts
+  s_3fd27c6d79c290::t_116313fbeb75d6 16,547-550,552-554,556-562,568-569,571,576,584
+  s_3fd27c6d79c290::t_1d2f6ca8f84a74 555,563-567,570,572-575,577-583,585
+  s_3fd27c6d79c290::t_5142093b5c4076 551
+  s_3fd27c6d79c290::t_3b5eaa3a826279 586
+src/shared/protocol.ts
+  s_3fd27c6d79c290::t_bd1951a07b4788 732
+src/webview/components/chat/SessionActionsMenu.tsx
+  s_3fd27c6d79c290::t_669e98168ab203 22
+  s_3fd27c6d79c290::t_14da926c71849a 388-391
+  s_3fd27c6d79c290::t_5142093b5c4076 395-397
+  s_3fd27c6d79c290::t_0e548748a87498 385-387,392-394,398
+src/webview/components/chat/SessionListView.tsx
+  s_3fd27c6d79c290::t_01c54e9ae36f4d 139
+  s_3fd27c6d79c290::t_68c3db9a5553d4 136-138,140
+  s_3fd27c6d79c290::t_d26976082896fd 3191-3206
+src/extension/webview-host/api-policy.test.ts
+  s_3fd27c6d79c290::t_5142093b5c4076 132-134
+  s_3fd27c6d79c290::t_8de1b15af84ee5 131,135
+src/webview/lib/client.test.ts
+  s_3fd27c6d79c290::t_cd283f9640021e 174,178,182
+  s_3fd27c6d79c290::t_24d0386659da93 175-177,179-181,183-185
+src/webview/components/chat/session-location-actions.ts
+  s_3fd27c6d79c290::t_23e1633e5513de 30,32
+  s_3fd27c6d79c290::t_5142093b5c4076 28
+  s_3fd27c6d79c290::t_f68d99ac4e4c0b 29,31,33-36
+src/extension/rest-proxy/handlers/session-history.ts
+  s_3fd27c6d79c290::t_d2b1a971ff322f 223-225,227-229,231
+  s_3fd27c6d79c290::t_f3ec3552b7faf2 3,5,226,230,232-234
+  s_3fd27c6d79c290::t_4408f5aee4e3f9 235-237
+src/extension/rest-proxy.test-support.ts
+  s_3fd27c6d79c290::t_50aabce9a95286 19
+src/webview/components/chat/session-location-actions.test.ts
+  s_3fd27c6d79c290::t_38603ca5b76644 144-145,149-150
+  s_3fd27c6d79c290::t_3c99433295a76e 140-143,146-148
+  s_3fd27c6d79c290::t_950fabc469b69a 13
+src/webview/components/chat/SessionListView.test.tsx
+  s_3fd27c6d79c290::t_f8e4b3b40dfc99 3867,3905,3915-3919,3921-3942,3947-3950,3952-3965,3967-3970
+  s_3fd27c6d79c290::t_7242c8dc88f335 3920,3951
+  s_3fd27c6d79c290::t_6a63921eecfb05 3943-3946
+  s_3fd27c6d79c290::t_8b2568bc157172 3966
+  s_3fd27c6d79c290::t_87c0e58d30296b 3971-3973
+  s_3fd27c6d79c290::t_7c06e496e99969 3974-3978
+src/webview/components/chat/SessionLocationIndicator.tsx
+  s_3fd27c6d79c290::t_9208d2570b2209 17,166-177
+src/extension/webview-host/api-policy.ts
+  s_3fd27c6d79c290::t_3bc4e1b316355d 287
+  s_3fd27c6d79c290::t_a3bf7fd90616b8 288-289
+  s_3fd27c6d79c290::t_ae8943e12508a5 286
+src/webview/components/chat/ChatHeader.test.tsx
+  s_3fd27c6d79c290::t_fdc6b26204694f 209-212,214,222,224-244
+  s_3fd27c6d79c290::t_5b70f52f03f6b6 223
+  s_3fd27c6d79c290::t_408ae7b7cbe457 213
+  s_3fd27c6d79c290::t_a248f31ed27953 215
+  s_3fd27c6d79c290::t_348ca8450c0abf 245
+src/webview/lib/client.ts
+  s_3fd27c6d79c290::t_719dd84bf30e7f 885
+  s_3fd27c6d79c290::t_5142093b5c4076 882
+  s_3fd27c6d79c290::t_8b856a5903ec73 883-884,886-887
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca2440edadba907b84e53adeca1734ffb33ed9a1",
+  "prompts": {},
+  "sessions": {
+    "s_3fd27c6d79c290": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d60dbd571ffei4eyUm6TPmuzjx",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
