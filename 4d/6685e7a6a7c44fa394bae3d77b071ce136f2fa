@@ -1,0 +1,54 @@
+src/webview/lib/client.ts
+  s_eaea09112d99bb::t_65d83785501d77 815-817
+  s_eaea09112d99bb::t_302dcbc7173547 821
+src/extension/sidebar-provider.editor.test.ts
+  s_eaea09112d99bb::t_7d8f72dd155167 393
+  s_5e7f3f7fe7dd94::t_5e503ff2bfd50c 407
+src/webview/lib/client.test.ts
+  s_eaea09112d99bb::t_b69cf20b7109de 57-61
+  s_5e7f3f7fe7dd94::t_9bc1f76030d458 70-72
+src/shared/protocol.ts
+  s_eaea09112d99bb::t_e91d6160457864 1027-1032
+src/extension/rest-proxy/session-catalog.ts
+  s_eaea09112d99bb::t_6e80c036f1a5ff 1807,1809-1815,2337-2340,2411,2429,2432-2436
+  s_5e7f3f7fe7dd94::t_42073ac1fc93a4 228,1764,1792,2477
+src/webview/components/chat/SessionListView.tsx
+  s_eaea09112d99bb::t_f3e98688f1f934 2763-2764
+  s_eaea09112d99bb::t_6dda96582381ca 1440
+  s_eaea09112d99bb::t_206f7788e7321c 3219
+  s_eaea09112d99bb::t_02cc495e19fc99 3194-3200
+  s_eaea09112d99bb::t_176c5da576d124 1835-1840
+  s_eaea09112d99bb::t_99dc64e2637f48 2485-2486
+  s_eaea09112d99bb::t_97de0aaacebd73 206,224-226,229,1536-1539,1564-1573,1833-1834,1841-1842,1977,2240,2501,3061
+src/webview/components/chat/SessionListView.test.tsx
+  s_eaea09112d99bb::t_0bebb73a78b789 1503-1515,1528-1546
+  s_eaea09112d99bb::t_51fb789e61fe5b 1516-1527
+src/extension/rest-proxy/session-catalog.test.ts
+  s_eaea09112d99bb::t_5ff3cb5f88cc91 1070-1134
+  s_eaea09112d99bb::t_2d7fddacde7cf6 1164,1167,1327-1330,1332-1335
+  s_5e7f3f7fe7dd94::t_6c6de9a703378b 1054-1057,1165-1166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d6685e7a6a7c44fa394bae3d77b071ce136f2fa",
+  "prompts": {},
+  "sessions": {
+    "s_5e7f3f7fe7dd94": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5fc763fdffeXvvInX46gIGaHx",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_eaea09112d99bb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5f6cb080ffehvSPXTuu38p1Jp",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
