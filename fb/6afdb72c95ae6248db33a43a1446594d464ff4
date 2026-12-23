@@ -1,0 +1,19 @@
+src/webview/components/chat/SessionLocationIndicator.tsx
+  s_99acffbde00a5f::t_9fca33164e14fd 157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb6afdb72c95ae6248db33a43a1446594d464ff4",
+  "prompts": {},
+  "sessions": {
+    "s_99acffbde00a5f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d600d3a2bffeAqQgtjDOCszKVg",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
