@@ -1,0 +1,21 @@
+src/extension/worktree-files-view.test.ts
+  s_99acffbde00a5f::t_b78cb76212a915 5,12,18
+src/extension/worktree-files-view.ts
+  s_99acffbde00a5f::t_7e8ee14b35f146 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3cc7f30f73dcc51b8687cabfda4705eaf894d26",
+  "prompts": {},
+  "sessions": {
+    "s_99acffbde00a5f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d600d3a2bffeAqQgtjDOCszKVg",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
