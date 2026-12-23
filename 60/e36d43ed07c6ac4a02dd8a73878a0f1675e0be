@@ -6,11 +6,14 @@ src/webview/components/chat/SessionListView.test.tsx
 src/webview/components/chat/SessionActionsMenu.tsx
   s_99acffbde00a5f::t_d0f0483b0953bc 19,24,380-381,383-399
   s_99acffbde00a5f::t_d2605fc8b07918 422,425,428
+  s_99acffbde00a5f::t_8ae03d9d2d9c19 382
+  s_99acffbde00a5f::t_bbfee9084cd70e 416-421,423-424,426
 e2e/tests/session-location.spec.ts
   s_99acffbde00a5f::t_110e4296da7a83 150
 src/webview/components/chat/SessionListView.tsx
   s_99acffbde00a5f::t_4c7f8f30183405 3180-3186,3188-3204
   s_742a609435272c::t_a971a7d56a945b 138,142
+  s_99acffbde00a5f::t_04fe781b58f131 3187
 docs/session-transfers.md
   s_99acffbde00a5f::t_25ed2833e41886 56-58,82-83
   s_99acffbde00a5f::t_bf7c6cda47fcac 91-92
@@ -20,6 +23,8 @@ src/webview/components/chat/session-location-actions.ts
 src/webview/components/chat/SessionLocationIndicator.tsx
   s_99acffbde00a5f::t_ea5422380f791b 169-181,208
   s_99acffbde00a5f::t_d3ef47c70cccd8 7,11,15,20
+  s_99acffbde00a5f::t_e9c3cb0e5dcb70 157-167
+  s_99acffbde00a5f::t_bbfee9084cd70e 168
 src/webview/components/chat/ChatHeader.test.tsx
   s_99acffbde00a5f::t_9e3bc2a96b9974 211
   s_99acffbde00a5f::t_1900a91ad8bf3c 210
