@@ -1,0 +1,86 @@
+src/extension/worktree-files-view.ts
+  s_42d7b6f42ad31c::t_c931d4e220949b 1-23,27-29,31-37,40-43,47-52,58,60-108,110-114
+  s_42d7b6f42ad31c::t_9807cb7d59859a 109
+  s_42d7b6f42ad31c::t_c2b7c73e2fb981 24-26
+  s_42d7b6f42ad31c::t_83f18117111402 30
+  s_42d7b6f42ad31c::t_4b24e51f7012ba 38-39
+  s_42d7b6f42ad31c::t_64fdcc224acc85 44-46
+  s_42d7b6f42ad31c::t_04b8b5115c49e9 53-57
+  s_42d7b6f42ad31c::t_ff292cb6ad5550 59
+src/webview/components/chat/SessionLocationIndicator.tsx
+  s_42d7b6f42ad31c::t_f245756272eeb0 7
+  s_42d7b6f42ad31c::t_d0d4d9018f1e13 11-14
+  s_42d7b6f42ad31c::t_8963097de0902b 201-211
+  s_cad0490f341567::t_603ef377297c08 36-45,197-200,212-213
+src/extension/webview-host/message-decoder.ts
+  s_42d7b6f42ad31c::t_ddeeddcca08926 138-139,141-142,145
+  s_42d7b6f42ad31c::t_8b964c061dd39a 143-144
+src/extension/extension.test.ts
+  s_42d7b6f42ad31c::t_08e64fde3d0d4f 1590-1594
+  s_42d7b6f42ad31c::t_df9832de43ebbb 2015
+package.json
+  s_42d7b6f42ad31c::t_48838926377c93 179-182,324-327
+  s_42d7b6f42ad31c::t_9abc6c5b20eb9e 176,482-486,536-537,539
+  s_42d7b6f42ad31c::t_209b82ce31e507 177
+  s_8107e18e15d8db::t_2bd344cdc2c0c6 175,178,328-329,538
+src/shared/protocol.ts
+  s_42d7b6f42ad31c::t_11b3bf760098e6 1470-1473
+src/extension/sidebar-provider-actions.test.ts
+  s_42d7b6f42ad31c::t_cc6bd401e56d08 195,1191-1201
+  s_42d7b6f42ad31c::t_55cbf7c73ea2b0 40,1165-1190,1202
+  s_42d7b6f42ad31c::t_4b1408dd657dbd 1203
+src/extension/worktree-files-view.test.ts
+  s_42d7b6f42ad31c::t_163aeadbc71a7b 1-17,20-74,76-134,159-160
+  s_42d7b6f42ad31c::t_74f49a8abbb398 18-19,75,135-158
+src/extension/webview-host/message-decoder.test.ts
+  s_42d7b6f42ad31c::t_15347ef47012be 1415-1419,1426
+src/webview/components/chat/ChatHeader.test.tsx
+  s_42d7b6f42ad31c::t_244a9d2681ef5d 141-144
+  s_42d7b6f42ad31c::t_cd22fb5f0d8515 389-391,422-443
+  s_42d7b6f42ad31c::t_0cee8e8fc34547 384-387,392-421
+  s_42d7b6f42ad31c::t_8150c866c29bf3 388
+src/extension/sidebar-provider.ts
+  s_42d7b6f42ad31c::t_2a5a35b8192e17 159,322,1521,4131-4135,4137
+src/extension/sidebar-provider-actions.ts
+  s_42d7b6f42ad31c::t_dfd930f58f4e9a 413,416,427,431-433
+  s_42d7b6f42ad31c::t_d57a3a66f71715 25
+  s_42d7b6f42ad31c::t_ca95bcedf1fa65 428-430
+  s_42d7b6f42ad31c::t_5ba4152eb855bc 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c91b821e9096d641aedf5734bb8d416f5db2feb",
+  "prompts": {},
+  "humans": {
+    "h_5be3b2ed709cd4": {
+      "author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_42d7b6f42ad31c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d60afec19ffesjkbLVH0n4NF1P",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_8107e18e15d8db": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d608e9a2bffeihJdNtHpsLcJ7R",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_cad0490f341567": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d60475296ffefgpZAOpuNfWW0P",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
