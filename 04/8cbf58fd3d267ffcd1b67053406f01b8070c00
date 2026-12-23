@@ -1,0 +1,51 @@
+src/webview/components/chat/SessionListView.test.tsx
+  s_99acffbde00a5f::t_7fb71f5140b9e2 3906-3947,4089
+  s_99acffbde00a5f::t_a86a166b99a747 3977-3978,3984
+  s_99acffbde00a5f::t_f1d0344276b184 3993-4030
+  s_99acffbde00a5f::t_8526e0149b59db 4088
+src/webview/components/chat/SessionActionsMenu.tsx
+  s_99acffbde00a5f::t_d0f0483b0953bc 19,24,376-394
+  s_99acffbde00a5f::t_d2605fc8b07918 399,402,405-407,415,418,421
+e2e/tests/session-location.spec.ts
+  s_99acffbde00a5f::t_110e4296da7a83 150
+src/webview/components/chat/SessionListView.tsx
+  s_99acffbde00a5f::t_4c7f8f30183405 3180-3203
+  s_742a609435272c::t_a971a7d56a945b 138,142
+docs/session-transfers.md
+  s_99acffbde00a5f::t_25ed2833e41886 56-58,82-83
+  s_99acffbde00a5f::t_bf7c6cda47fcac 91-92
+src/webview/components/chat/session-location-actions.ts
+  s_99acffbde00a5f::t_814d34cb0780b8 2-6,8,12-27
+  s_742a609435272c::t_f9bc2782a9f287 28
+src/webview/components/chat/SessionLocationIndicator.tsx
+  s_99acffbde00a5f::t_ea5422380f791b 157-170,195
+  s_99acffbde00a5f::t_d3ef47c70cccd8 6,10,14,19,155
+src/webview/components/chat/ChatHeader.test.tsx
+  s_99acffbde00a5f::t_9e3bc2a96b9974 211
+  s_99acffbde00a5f::t_1900a91ad8bf3c 210
+  s_99acffbde00a5f::t_38185f6831361d 394,427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "048cbf58fd3d267ffcd1b67053406f01b8070c00",
+  "prompts": {},
+  "sessions": {
+    "s_742a609435272c": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5fde1ec6ffejMx99EyztHsa4L",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_99acffbde00a5f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d600d3a2bffeAqQgtjDOCszKVg",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
