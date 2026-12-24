@@ -1,0 +1,35 @@
+src/webview/styles/session-list.css
+  s_5ce289e1976b40::t_000dbb1465d0ca 905-922
+src/webview/components/chat/SessionListView.tsx
+  s_5ce289e1976b40::t_3c3da106fb9aa8 2654-2655,2685
+  s_f1c53e3a56e8d4::t_271709356d46ae 1669-1673,1677,2656-2684,2707,2716,3569-3576
+  s_5ce289e1976b40::t_970b9c5308a960 1610-1613,2704-2706,2708-2715,2717-2723,3040
+  s_f1c53e3a56e8d4::t_211757bfdd55df 700-708,1667-1668,1678,1682-1689,2477,3532,3563-3568,3577-3578
+src/webview/components/chat/SessionListView.test.tsx
+  s_5ce289e1976b40::t_084f632d3d5577 1458-1488
+  s_5ce289e1976b40::t_c50c7962a14bbe 1489-1529
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b9871cc48d5e17f43e4bc5371a9365f925b8eb0e",
+  "prompts": {},
+  "sessions": {
+    "s_5ce289e1976b40": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5a398030ffe7VeoG8Bu2AOLnJ",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    },
+    "s_f1c53e3a56e8d4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d59f4c6a0ffe4fibnh2SNZ6rgw",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
