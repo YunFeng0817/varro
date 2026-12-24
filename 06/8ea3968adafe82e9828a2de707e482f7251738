@@ -1,0 +1,38 @@
+src/extension/worktree-files-view.ts
+  s_cfd44a1ca9ed86::t_18ce3fdabb0034 294
+  s_cfd44a1ca9ed86::t_5041bc10f59b1d 1-2,6,11-19,27-33,44-45,54,61,68,91-93,95-99,136-197,209,261-293,295-324,326-339
+  s_cfd44a1ca9ed86::t_60919aca2f040d 325
+  s_cfd44a1ca9ed86::t_a9dfa00c12353b 94
+  s_cfd44a1ca9ed86::t_c8ca58c961cd84 340
+package.json
+  s_cfd44a1ca9ed86::t_6ecc5cd342e3b0 325-329
+  s_cfd44a1ca9ed86::t_d455b727e0c1fe 324
+  s_cfd44a1ca9ed86::t_fec65d49ffcaf4 496,501,504-508,558-561
+src/extension/file-search-service.ts
+  s_cfd44a1ca9ed86::t_755a17341a76ba 45
+src/extension/worktree-files-view.test.ts
+  s_cfd44a1ca9ed86::t_60919aca2f040d 91,311
+  s_cfd44a1ca9ed86::t_68f8bf348ee860 13,15-32,43-78,80,82,95-104,109-115,117-122,130,148-151,159-170,179-181,234-237,254-270,302-310,312-405
+  s_cfd44a1ca9ed86::t_8a6f78f3a2f90f 116
+  s_cfd44a1ca9ed86::t_f6791976e481ce 406
+  s_cfd44a1ca9ed86::t_4fa0847a89d88f 1
+src/extension/extension.test.ts
+  s_cfd44a1ca9ed86::t_35d6b42f3dd559 1591,1596,1600-1603
+  s_cfd44a1ca9ed86::t_61500d454639bf 1604
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "068ea3968adafe82e9828a2de707e482f7251738",
+  "prompts": {},
+  "sessions": {
+    "s_cfd44a1ca9ed86": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5a6f5be2ffe3WcW71tBt3iHox",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+      },
+      "human_author": "Yun Feng <yun.feng0817@gmail.com>"
+    }
+  }
+}
